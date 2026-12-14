@@ -11,6 +11,8 @@ academy.css              Hoja de estilos propia (estilo token-city.com, modo osc
 academy.js               Botón flotante (modo oscuro/claro e idioma ES/EN) y animaciones de entrada al hacer scroll
 images/token-city-logo.svg  Logo de Token City (blanco) de la cabecera y el pie
 images/yael-oaknin.jpg   Foto de la ponente (600 × 600 px)
+images/og-academy.jpg    Miniatura al compartir en redes (1200 × 630 px)
+images/favicon.ico, favicon-32.png, favicon-192.png, apple-touch-icon.png  Favicon «TC» (generados desde images/TC-1 (1).png)
 LEEME.md                 Este archivo
 ```
 
@@ -19,7 +21,7 @@ LEEME.md                 Este archivo
 1. Subir `index.html`, `academy.css`, `academy.js` y la carpeta `images/` a la raíz del hosting del subdominio `academy.token-city.com`, respetando la estructura de carpetas.
 2. DNS: crear el registro del subdominio `academy` en la zona de `token-city.com` (CNAME o A, según el hosting elegido).
 3. Activar HTTPS (certificado SSL) y redirigir `http://` a `https://`. Las etiquetas `canonical` y `og:url` ya apuntan a `https://academy.token-city.com/`.
-4. Comprobar que `https://academy.token-city.com/images/yael-oaknin.jpg` carga (es también la imagen al compartir en LinkedIn y WhatsApp).
+4. Comprobar que `https://academy.token-city.com/images/og-academy.jpg` carga (es la imagen al compartir en LinkedIn y WhatsApp).
 
 Cualquier hosting estático sirve: el mismo servidor de token-city.com, Netlify, Vercel, Cloudflare Pages, GitHub Pages o un bucket S3 con CloudFront.
 
