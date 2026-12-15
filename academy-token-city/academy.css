@@ -675,6 +675,40 @@ body.light-mode .level--mid-low  { color: #0e7490; }
 body.light-mode .level--mid      { color: #1855BA; background: rgba(24, 85, 186, 0.08); border-color: rgba(24, 85, 186, 0.3); }
 body.light-mode .level--advanced { color: #9333ea; }
 
+/* Hero y tarjeta de Yael: siempre oscuros, también en modo claro.
+   Se restauran aquí las variables del tema oscuro para ese bloque. */
+body.light-mode .always-dark {
+    --accent-blue: #60a5fa;
+    --accent-blue-soft: #7eb3ff;
+    --text-main: #ffffff;
+    --text-muted: #9ca3af;
+    --text-soft: #cbd5e1;
+    --glass-bg: rgba(255, 255, 255, 0.03);
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --link-hover: #ffffff;
+    --surface: rgba(10, 14, 22, 0.75);
+    --surface-border: rgba(255, 255, 255, 0.1);
+    --surface-row: rgba(255, 255, 255, 0.04);
+    --surface-row-border: rgba(255, 255, 255, 0.06);
+    --ghost-bg: rgba(255, 255, 255, 0.08);
+    --ghost-bg-hover: rgba(255, 255, 255, 0.14);
+    --ghost-border: rgba(255, 255, 255, 0.2);
+    --ghost-text: #ffffff;
+    --grid-line: rgba(255, 255, 255, 0.05);
+    --shadow-strong: 0 30px 80px rgba(0, 0, 0, 0.45);
+    color: var(--text-main);
+}
+body.light-mode .hero.always-dark { background: #05070a; }
+body.light-mode .always-dark .hero-glow { background: radial-gradient(circle, rgba(24, 85, 186, 0.38), transparent 65%); }
+body.light-mode .always-dark .info-price { background: rgba(24, 85, 186, 0.18); border-color: rgba(24, 85, 186, 0.45); }
+body.light-mode .speaker.always-dark {
+    background: linear-gradient(135deg, rgba(24, 85, 186, 0.22), rgba(255, 255, 255, 0.02) 60%), #05070a;
+    border-color: rgba(24, 85, 186, 0.3);
+}
+body.light-mode .always-dark .speaker-photo { box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5); }
+body.light-mode .always-dark .speaker-ring--inner { background: conic-gradient(from 0deg, transparent 0deg 60deg, rgba(126, 179, 255, 0.25) 100deg, #9cc4ff 320deg, transparent 321deg); filter: drop-shadow(0 0 6px rgba(126, 179, 255, 0.6)); }
+body.light-mode .always-dark .speaker-ring--outer { background: conic-gradient(from 180deg, transparent 0deg 120deg, rgba(79, 134, 237, 0.25) 160deg, #4f86ed 300deg, transparent 301deg); filter: drop-shadow(0 0 6px rgba(79, 134, 237, 0.6)); }
+
 /* ==========================================================
    Idioma (body.lang-en) — mismas utilidades que token-city.com
    ========================================================== */
