@@ -545,6 +545,17 @@ body.light-mode .speaker-ring--outer { background: conic-gradient(from 180deg, t
 .price-card .small { font-size: 0.85rem; color: var(--text-muted); text-align: center; }
 .price-card .smaller { font-size: 0.8rem; color: var(--text-muted); }
 .price-card .btn { width: 100%; }
+/* Aviso de IVA junto al precio, en pequeño */
+.amount .vat {
+    display: inline-block;
+    vertical-align: middle;
+    margin-left: 4px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    line-height: 1.2;
+    color: var(--text-muted);
+}
 
 @media (max-width: 860px) { .pricing { grid-template-columns: 1fr; } }
 
